@@ -35,10 +35,11 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=anaTuli133&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff&count_private=true" alt="Anamika's GitHub Stats"/>
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=anaTuli133&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Anamika's Top Languages"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Anamika's Profile Details"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Anamika's Top Languages"/>
 
 </div>
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=anaTuli133&theme=tokyonight&cache_seconds=300" />
 </p>
 
